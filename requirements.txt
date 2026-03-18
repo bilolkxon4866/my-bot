@@ -1,7 +1,8 @@
-import asyncio
-import aiohttp
-import mysql.connector
+# Asinxron HTTP so'rovlar uchun
+aiohttp==3.9.1
 
-from aiogram import Bot, Dispatcher, Router, F
-from aiogram.types import Message
-from aiogram.filters import Command
+# MySQL bilan ishlash uchun rasmiy connector
+mysql-connector-python==8.3.0
+
+# Telegram bot framework
+aiogram==3.4.1
